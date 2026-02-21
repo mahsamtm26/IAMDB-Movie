@@ -1,0 +1,45 @@
+@import '@fontsource/inter/400.css'; /* Regular */
+@import '@fontsource/inter/600.css'; /* SemiBold */
+@import '@fontsource/inter/700.css'; /* Bold */
+@import '@fontsource/inter/900.css';/* black */
+
+
+@import "tailwindcss";
+
+:root {
+  --font-sans: 'Inter', sans-serif;
+}
+
+* {
+  scroll-behavior: auto !important; 
+}
+
+@theme{
+  --color-Primary : #222C4F;
+  --color-dark: #070D23;
+  --color-Yellow:#F2C94C;
+  --color-Accent:#724CF9;
+  --color-shadow:#222C4F;
+  --color-bg-dark:#121421;
+  
+  @keyframes spin-soft {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+  --animate-spin-soft: spin-soft 0.8s linear infinite;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+body {
+    /* رنگ تیره اصلی */
+    background-color: #121421; 
+}
+
+.flex.flex-col.divide-y {
+  min-height: 800px; /* این باعث می‌شود صفحه در لحظه جابجایی دیتای جدید، کوتاه نشود */
+}
+
